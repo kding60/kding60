@@ -11,14 +11,19 @@ I build end-to-end web applications, distributed backend services, and interacti
 
 <table>
   <tr>
-    <td width="50%" valign="middle">
-      <p align="center"><a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero-dark.webp"><img src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero.webp" alt="Kibako recipe cards in an Obsidian vault" width="100%" /></picture></a></p>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero.webp" alt="Kibako recipe cards in an Obsidian vault" width="87%" /></picture></a></p>
       <p align="center">
-        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/recipe-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/recipe.webp" alt="Kibako recipe page in cooking mode" width="48%" /></picture></a>
-        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/person-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/person.webp" alt="Kibako page for a friend" width="48%" /></picture></a>
+        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/recipe-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/recipe.webp" alt="Kibako recipe page in cooking mode" width="43.5%" /></picture></a>
+        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/person-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/person.webp" alt="Kibako page for a friend" width="43.5%" /></picture></a>
       </p>
+      <h4>
+        <a href="https://github.com/kding60/kibako">Kibako</a>
+      </h4>
+      <p>Second brain for Obsidian. Recipes, people, books, and study notes stay plain Markdown and open as cards and pages. AI assistants add notes over MCP, and their edits to existing ones wait for approval.</p>
+      <p><sub><code>TypeScript</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>Obsidian API</code> · <code>MCP</code> · <code>Zod</code> · <code>Vitest</code></sub></p>
     </td>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <p align="center">
         <a href="https://github.com/kding60/MacPulse"><img align="top" src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/overview.png" alt="MacPulse system overview" width="48%" /></a>
         <a href="https://github.com/kding60/MacPulse"><img align="top" src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/battery.png" alt="MacPulse battery and charge limiter" width="48%" /></a>
@@ -27,17 +32,6 @@ I build end-to-end web applications, distributed backend services, and interacti
         <a href="https://github.com/kding60/MacPulse"><img align="top" src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/cpu.png" alt="MacPulse CPU detail" width="48%" /></a>
         <a href="https://github.com/kding60/MacPulse"><img align="top" src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/network.png" alt="MacPulse network and speed test" width="48%" /></a>
       </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>
-        <a href="https://github.com/kding60/kibako">Kibako</a>
-      </h4>
-      <p>Second brain for Obsidian. Recipes, people, books, and study notes stay plain Markdown and open as cards and pages. AI assistants add notes over MCP, and their edits to existing ones wait for approval.</p>
-      <p><sub><code>TypeScript</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>Obsidian API</code> · <code>MCP</code> · <code>Zod</code> · <code>Vitest</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
       <h4>
         <a href="https://github.com/kding60/MacPulse">MacPulse</a>
         &nbsp;·&nbsp;
@@ -48,23 +42,12 @@ I build end-to-end web applications, distributed backend services, and interacti
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="middle">
-      <p align="center"><a href="https://stressalpha.vercel.app"><img src="https://raw.githubusercontent.com/kding60/stress-alpha/main/docs/images/cockpit-preview.png" alt="StressAlpha Dual-Pane Cockpit" width="100%" /></a></p>
-      <p align="center">
-        <a href="https://stressalpha.vercel.app"><img align="top" src="https://raw.githubusercontent.com/kding60/stress-alpha/main/docs/images/screener-preview.png" alt="StressAlpha Screener" width="48%" /></a>
-        <a href="https://stressalpha.vercel.app"><img align="top" src="https://raw.githubusercontent.com/kding60/stress-alpha/main/docs/images/memo-preview.png" alt="StressAlpha IC Memo" width="48%" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="middle">
-      <p align="center"><a href="https://kding60.github.io/pokebastion/"><img src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/home.png" alt="PokéBastion TD Live Combat" width="100%" /></a></p>
-      <p align="center">
-        <a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/draft.png" alt="PokéBastion Prep & Pathfinding" width="48%" /></a>
-        <a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/combat.png" alt="PokéBastion Starter Draft" width="48%" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
+      <p align="center"><a href="https://stressalpha.vercel.app"><img align="top" src="https://raw.githubusercontent.com/kding60/stress-alpha/main/docs/images/cockpit-preview.png" alt="StressAlpha Dual-Pane Cockpit" width="93.5%" /></a></p>
+      <p align="center">
+        <a href="https://stressalpha.vercel.app"><img align="top" src="https://raw.githubusercontent.com/kding60/stress-alpha/main/docs/images/screener-preview.png" alt="StressAlpha Screener" width="44.9%" /></a>
+        <a href="https://stressalpha.vercel.app"><img align="top" src="https://raw.githubusercontent.com/kding60/stress-alpha/main/docs/images/memo-preview.png" alt="StressAlpha IC Memo" width="44.9%" /></a>
+      </p>
       <h4>
         <a href="https://github.com/kding60/stress-alpha">StressAlpha</a>
         &nbsp;·&nbsp;
@@ -74,6 +57,11 @@ I build end-to-end web applications, distributed backend services, and interacti
       <p><sub><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>PostgreSQL</code> · <code>Drizzle ORM</code></sub></p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/home.png" alt="PokéBastion TD Live Combat" width="100%" /></a></p>
+      <p align="center">
+        <a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/draft.png" alt="PokéBastion Prep & Pathfinding" width="48%" /></a>
+        <a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/combat.png" alt="PokéBastion Starter Draft" width="48%" /></a>
+      </p>
       <h4>
         <a href="https://github.com/kding60/pokebastion">PokéBastion TD</a>
         &nbsp;·&nbsp;
