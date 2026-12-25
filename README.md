@@ -3,7 +3,7 @@
 **Full-Stack Software Engineer @ Amazon Prime Video**  
 M.S. Computer Science (Machine Learning), **Georgia Tech** · B.S. Computer Science, **UC Santa Cruz**
 
-I build end-to-end web applications, distributed backend services, and interactive interfaces. Outside of work, I'm usually indoor bouldering, doing calisthenics, cooking, reading, or catching up on a good C-drama/K-drama.
+I build end-to-end web applications, distributed backend services, and interactive interfaces. Outside of work, I'm usually exercising, cooking, reading, or catching up on a good C-drama/K-drama.
 
 ---
 
