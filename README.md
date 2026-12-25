@@ -22,6 +22,7 @@ I build end-to-end web applications, distributed backend services, and interacti
       </h4>
       <p>Second brain for Obsidian. Recipes, people, books, and study notes stay plain Markdown and open as cards and pages. AI assistants add notes over MCP, and their edits to existing ones wait for approval.</p>
       <p><sub><code>TypeScript</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>Obsidian API</code> · <code>MCP</code> · <code>Zod</code> · <code>Vitest</code></sub></p>
+      <p></p>
     </td>
     <td width="50%" valign="top">
       <p align="center">
@@ -39,6 +40,7 @@ I build end-to-end web applications, distributed backend services, and interacti
       </h4>
       <p>Native macOS menu bar utility for CPU, memory, storage, network, and battery stats. Includes an Apple Silicon charge limiter, a safe junk cleaner, and a built-in speed test, with near-zero idle CPU.</p>
       <p><sub><code>Swift 6</code> · <code>SwiftUI</code> · <code>IOKit</code> · <code>CoreWLAN</code> · <code>IOBluetooth</code></sub></p>
+      <p></p>
     </td>
   </tr>
   <tr>
@@ -55,6 +57,7 @@ I build end-to-end web applications, distributed backend services, and interacti
       </h4>
       <p>Equity earnings and scenario stress-testing web app covering 521 stocks. Combines client-side valuation modeling and custom SVG charts with automated SEC EDGAR &amp; Yahoo Finance ingestion.</p>
       <p><sub><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>PostgreSQL</code> · <code>Drizzle ORM</code></sub></p>
+      <p></p>
     </td>
     <td width="50%" valign="top">
       <p align="center"><a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/home.png" alt="PokéBastion TD Live Combat" width="100%" /></a></p>
@@ -69,6 +72,7 @@ I build end-to-end web applications, distributed backend services, and interacti
       </h4>
       <p>Open-map roguelike tower defense game for the browser. Enemies dynamically pathfind around player-built walls across a 28×18 grid, with 152 playable units, specialization trees, and live repositioning.</p>
       <p><sub><code>TypeScript</code> · <code>Phaser 3</code> · <code>Vite</code> · <code>HTML5 Canvas</code> · <code>Vitest</code> · <code>Playwright</code></sub></p>
+      <p></p>
     </td>
   </tr>
 </table>
