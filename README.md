@@ -24,10 +24,13 @@ I build end-to-end web applications, distributed backend services, and interacti
       <p><sub><code>TypeScript</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>Obsidian API</code> · <code>MCP</code> · <code>Zod</code> · <code>Vitest</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/kding60/MacPulse"><img src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/overview.png" alt="MacPulse system overview" width="84%" /></a></p>
       <p align="center">
+        <a href="https://github.com/kding60/MacPulse"><img src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/overview.png" alt="MacPulse system overview" width="48%" /></a>
         <a href="https://github.com/kding60/MacPulse"><img src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/battery.png" alt="MacPulse battery and charge limiter" width="48%" /></a>
+      </p>
+      <p align="center">
         <a href="https://github.com/kding60/MacPulse"><img src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/cpu.png" alt="MacPulse CPU detail" width="48%" /></a>
+        <a href="https://github.com/kding60/MacPulse"><img src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/network.png" alt="MacPulse network and speed test" width="48%" /></a>
       </p>
       <h4>
         <a href="https://github.com/kding60/MacPulse">MacPulse</a>
