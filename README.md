@@ -54,6 +54,36 @@ I build end-to-end web applications, distributed backend services, and interacti
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero-dark.webp"><img src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero.webp" alt="Kibako recipe cards in an Obsidian vault" width="100%" /></picture></a>
+      <h4>
+        <a href="https://github.com/kding60/kibako">Kibako</a>
+      </h4>
+      <p>Second brain for Obsidian. Recipes, people, books, and study notes stay plain Markdown and open as cards and pages. AI assistants add notes over MCP, and their edits to existing ones wait for approval.</p>
+      <p><sub><code>TypeScript</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>Obsidian API</code> · <code>MCP</code> · <code>Zod</code> · <code>Vitest</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/kding60/MacPulse"><img src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/overview.png" alt="MacPulse system overview" width="84%" /></a></p>
+      <h4>
+        <a href="https://github.com/kding60/MacPulse">MacPulse</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/kding60/MacPulse/releases/latest"><sub>Download ↗</sub></a>
+      </h4>
+      <p>Native macOS menu bar utility for CPU, memory, storage, network, and battery stats. Includes an Apple Silicon charge limiter, a safe junk cleaner, and a built-in speed test, with near-zero idle CPU.</p>
+      <p><sub><code>Swift 6</code> · <code>SwiftUI</code> · <code>IOKit</code> · <code>CoreWLAN</code> · <code>IOBluetooth</code></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/recipe-dark.webp"><img src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/recipe.webp" alt="Kibako recipe page in cooking mode" width="48%" /></picture></a>
+      <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/person-dark.webp"><img src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/person.webp" alt="Kibako page for a friend" width="48%" /></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kding60/MacPulse"><img src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/battery.png" alt="MacPulse battery and charge limiter" width="48%" /></a>
+      <a href="https://github.com/kding60/MacPulse"><img src="https://raw.githubusercontent.com/kding60/MacPulse/main/Assets/Screenshots/cpu.png" alt="MacPulse CPU detail" width="48%" /></a>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -62,7 +92,7 @@ I build end-to-end web applications, distributed backend services, and interacti
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Frontend** | `TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `HTML5 Canvas` · `SVG` · `Phaser 3` · `Angular` |
-| **Backend & Systems** | `Java` · `Python` · `Node.js` · `Scala` · `C++` · `C#` · `.NET` · `SQL` |
+| **Frontend** | `TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `HTML5 Canvas` · `SVG` · `Phaser 3` · `Angular` · `SwiftUI` |
+| **Backend & Systems** | `Java` · `Python` · `Node.js` · `Scala` · `C++` · `Swift` · `C#` · `.NET` · `SQL` |
 | **Data & Cloud** | `AWS` · `PostgreSQL` · `DynamoDB` · `Supabase` · `Apache Spark` · `Drizzle ORM` · `Docker` · `Linux` · `Vercel` |
 | **ML & Testing** | `PyTorch` · `scikit-learn` · `TensorFlow` · `Pandas` · `NumPy` · `SciPy` · `Vitest` · `Playwright` |
