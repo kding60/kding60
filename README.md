@@ -60,10 +60,10 @@ I build end-to-end web applications, distributed backend services, and interacti
       <p></p>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/home.png" alt="PokéBastion TD Live Combat" width="100%" /></a></p>
+      <p align="center"><a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/home.png" alt="PokéBastion TD home screen" width="100%" /></a></p>
       <p align="center">
-        <a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/draft.png" alt="PokéBastion Prep & Pathfinding" width="48%" /></a>
-        <a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/combat.png" alt="PokéBastion Starter Draft" width="48%" /></a>
+        <a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/draft.png" alt="PokéBastion TD team draft" width="48%" /></a>
+        <a href="https://kding60.github.io/pokebastion/"><img align="top" src="https://raw.githubusercontent.com/kding60/pokebastion/master/docs/screenshots/combat.png" alt="PokéBastion TD wave combat" width="48%" /></a>
       </p>
       <h4>
         <a href="https://github.com/kding60/pokebastion">PokéBastion TD</a>
