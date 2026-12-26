@@ -15,7 +15,7 @@ I build end-to-end web applications, distributed backend services, and interacti
       <p align="center"><a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero.webp" alt="People in Kibako beside a chat with Kibako AI, which asks to approve a change" width="87%" /></picture></a></p>
       <p align="center">
         <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/shelf-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/shelf.webp" alt="Kibako shelf of books, films, shows, anime and games" width="43.5%" /></picture></a>
-        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/study-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/study.webp" alt="Coding problems to practise in Kibako" width="43.5%" /></picture></a>
+        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kding60/main/images/kibako-study-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kding60/main/images/kibako-study.webp" alt="Coding problems to practise in Kibako" width="43.5%" /></picture></a>
       </p>
       <h4>
         <a href="https://github.com/kding60/kibako">Kibako</a>
