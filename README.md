@@ -12,7 +12,7 @@ I build end-to-end web applications, distributed backend services, and interacti
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero.webp" alt="Kibako in an Obsidian vault" width="87%" /></picture></a></p>
+      <p align="center"><a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero.webp" alt="People in Kibako beside a chat with Kibako AI, which asks to approve a change" width="87%" /></picture></a></p>
       <p align="center">
         <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/shelf-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/shelf.webp" alt="Kibako shelf of books, films, shows, anime and games" width="43.5%" /></picture></a>
         <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/study-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/study.webp" alt="Coding problems to practise in Kibako" width="43.5%" /></picture></a>
@@ -20,7 +20,7 @@ I build end-to-end web applications, distributed backend services, and interacti
       <h4>
         <a href="https://github.com/kding60/kibako">Kibako</a>
       </h4>
-      <p>Second brain for Obsidian. Recipes, people, books, and study notes stay plain Markdown and open as cards and pages. AI assistants add notes over MCP, and their edits to existing ones wait for approval.</p>
+      <p>Second brain for Obsidian. Recipes, people, books, and study notes stay plain Markdown and open as cards and pages. Ask about them in a sidebar chat that runs on Claude Code, or connect other AI assistants over MCP. Their edits to existing notes wait for approval.</p>
       <p><sub><code>TypeScript</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>Obsidian API</code> · <code>MCP</code> · <code>Zod</code> · <code>Vitest</code></sub></p>
       <p></p>
     </td>
