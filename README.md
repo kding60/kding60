@@ -12,10 +12,10 @@ I build end-to-end web applications, distributed backend services, and interacti
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero.webp" alt="Kibako recipe cards in an Obsidian vault" width="87%" /></picture></a></p>
+      <p align="center"><a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/hero.webp" alt="Kibako in an Obsidian vault" width="87%" /></picture></a></p>
       <p align="center">
-        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/recipe-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/recipe.webp" alt="Kibako recipe page in cooking mode" width="43.5%" /></picture></a>
-        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/person-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/person.webp" alt="Kibako page for a friend" width="43.5%" /></picture></a>
+        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/shelf-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/shelf.webp" alt="Kibako shelf of books, films, shows, anime and games" width="43.5%" /></picture></a>
+        <a href="https://github.com/kding60/kibako"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/study-dark.webp"><img align="top" src="https://raw.githubusercontent.com/kding60/kibako/main/docs/images/study.webp" alt="Coding problems to practise in Kibako" width="43.5%" /></picture></a>
       </p>
       <h4>
         <a href="https://github.com/kding60/kibako">Kibako</a>
