@@ -70,7 +70,7 @@ I build end-to-end web applications, distributed backend services, and interacti
         &nbsp;·&nbsp;
         <a href="https://kding60.github.io/pokebastion/">Play Live ↗</a>
       </h4>
-      <p>Open-map roguelike tower defense game for the browser. Enemies dynamically pathfind around player-built walls across a 28×18 grid, with 152 playable units, specialization trees, and live repositioning.</p>
+      <p>Open-map roguelike tower defense game for the browser. Enemies dynamically pathfind around player-built walls across a 28×18 grid, with 68 playable Pokémon, specialization trees, and live repositioning.</p>
       <p><sub><code>TypeScript</code> · <code>Phaser 3</code> · <code>Vite</code> · <code>HTML5 Canvas</code> · <code>Vitest</code> · <code>Playwright</code></sub></p>
       <p></p>
     </td>
